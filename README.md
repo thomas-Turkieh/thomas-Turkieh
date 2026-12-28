@@ -1,6 +1,6 @@
 # Thomas Turkieh
 
-MS student in Computer Science and Mathematics at École Polytechnique (Cycle ingénieur polytechnicien).
+MS student in Computer Science and Mathematics at École Polytechnique (Cycle ingénieur polytechnicien), top 3% of class.
 Before that, a BS in Mathematics and Physics there, ranked 2nd of the physics major, with an exchange semester at NTU Singapore.
 
 Next: research internship at the MIT Operations Research Center (expected Apr 2027), supervised by Saurabh Amin, on network investment games where agents build capacity on a shared network.
